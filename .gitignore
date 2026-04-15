@@ -1,0 +1,14 @@
+# Esconde suas chaves de API (MUITO IMPORTANTE)
+.env
+
+# Esconde o ambiente virtual
+.venv/
+venv/
+env/
+
+# Esconde arquivos temporários do Python
+__pycache__/
+*.pyc
+
+# Esconde os dados pesados baixados da CVM
+dados_cvm/
